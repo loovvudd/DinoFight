@@ -1,0 +1,6 @@
+{
+    "name": "DinoFight.Runtime",
+    "rootNamespace": "DinoFight",
+    "references": [ "Unity.InputSystem", "UnityEngine.UI" ],
+    "autoReferenced": true
+}

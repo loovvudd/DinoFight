@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: AirKick
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 3
+  loopClip: 0
+  startup: 0.09
+  active: 0.12
+  recovery: 0.16
+  hitboxCenter: {x: 0.6, y: 0.35}
+  hitboxSize: {x: 1.15, y: 1.15}
+  damage: 10
+  guardDamage: 20
+  knockback: {x: 6.4, y: 4}
+  knockbackGrowth: 1.3
+  hitstun: 0.32
+  spike: 0
+  followUp: {fileID: 0}
+  selfVelocity: {x: 0, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 0, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 0
+  projectile: {fileID: 0}
+  projectileOffset: {x: 0.6, y: 0.5}
+  bothSides: 0
+  cooldown: 0
+  castEffect: 0
+  usefulRange: {x: 0, y: 1.5}
+  hitStop: 0.08
+  shake: 0.45
+  swingCue: 10
+  hitCue: 12

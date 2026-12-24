@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: DashStrike
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 2
+  loopClip: 1
+  startup: 0.02
+  active: 0.18
+  recovery: 0.2
+  hitboxCenter: {x: 0.45, y: 0.45}
+  hitboxSize: {x: 1, y: 0.85}
+  damage: 7
+  guardDamage: 18
+  knockback: {x: 2.4, y: 8.2}
+  knockbackGrowth: 0.8
+  hitstun: 0.44
+  spike: 0
+  followUp: {fileID: 0}
+  selfVelocity: {x: 0, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 0, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 0
+  projectile: {fileID: 0}
+  projectileOffset: {x: 0.6, y: 0.5}
+  bothSides: 0
+  cooldown: 0
+  castEffect: 0
+  usefulRange: {x: 0, y: 1.5}
+  hitStop: 0.07
+  shake: 0.45
+  swingCue: 10
+  hitCue: 12

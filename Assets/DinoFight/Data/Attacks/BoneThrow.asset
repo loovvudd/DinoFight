@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: BoneThrow
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 3
+  loopClip: 0
+  startup: 0.13
+  active: 0.08
+  recovery: 0.2
+  hitboxCenter: {x: 0, y: 0}
+  hitboxSize: {x: 0, y: 0}
+  damage: 6
+  guardDamage: 12
+  knockback: {x: 2.4, y: 6.4}
+  knockbackGrowth: 0.5
+  hitstun: 0.46
+  spike: 0
+  followUp: {fileID: 0}
+  selfVelocity: {x: 0, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 0, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 0
+  projectile: {fileID: 2163658214755485831, guid: 454e31d0a01c2244a948de22f7f02a21, type: 3}
+  projectileOffset: {x: 0.7, y: 0.55}
+  bothSides: 0
+  cooldown: 4
+  castEffect: 5
+  usefulRange: {x: 0.8, y: 5}
+  hitStop: 0.05
+  shake: 0.35
+  swingCue: 35
+  hitCue: 11

@@ -1,0 +1,420 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf3df58866bc0e4ba4a57b5e4f1e65d, type: 3}
+  m_Name: PixelFont
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.UI.PixelFont
+  texture: {fileID: 2800000, guid: 75ec52c8b50ef444b8acbd26af72cf45, type: 3}
+  lineHeight: 7
+  spaceWidth: 3
+  glyphs:
+  - character: 65
+    x: 1
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 66
+    x: 7
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 67
+    x: 13
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 68
+    x: 19
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 69
+    x: 25
+    y: 1
+    width: 4
+    height: 7
+    rise: 0
+  - character: 70
+    x: 30
+    y: 1
+    width: 4
+    height: 7
+    rise: 0
+  - character: 71
+    x: 35
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 72
+    x: 41
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 73
+    x: 47
+    y: 1
+    width: 2
+    height: 7
+    rise: 0
+  - character: 74
+    x: 50
+    y: 1
+    width: 4
+    height: 7
+    rise: 0
+  - character: 75
+    x: 55
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 76
+    x: 61
+    y: 1
+    width: 4
+    height: 7
+    rise: 0
+  - character: 77
+    x: 66
+    y: 1
+    width: 7
+    height: 7
+    rise: 0
+  - character: 78
+    x: 74
+    y: 1
+    width: 6
+    height: 7
+    rise: 0
+  - character: 79
+    x: 81
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 80
+    x: 87
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 81
+    x: 93
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 82
+    x: 99
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 83
+    x: 105
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 84
+    x: 111
+    y: 1
+    width: 6
+    height: 7
+    rise: 0
+  - character: 85
+    x: 118
+    y: 1
+    width: 5
+    height: 7
+    rise: 0
+  - character: 86
+    x: 1
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 87
+    x: 7
+    y: 12
+    width: 7
+    height: 7
+    rise: 0
+  - character: 88
+    x: 15
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 89
+    x: 21
+    y: 12
+    width: 6
+    height: 7
+    rise: 0
+  - character: 90
+    x: 28
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 48
+    x: 34
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 49
+    x: 40
+    y: 12
+    width: 4
+    height: 7
+    rise: 0
+  - character: 50
+    x: 45
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 51
+    x: 51
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 52
+    x: 57
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 53
+    x: 63
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 54
+    x: 69
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 55
+    x: 75
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 56
+    x: 81
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 57
+    x: 87
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 46
+    x: 93
+    y: 12
+    width: 2
+    height: 7
+    rise: 0
+  - character: 44
+    x: 96
+    y: 12
+    width: 2
+    height: 7
+    rise: 0
+  - character: 58
+    x: 99
+    y: 12
+    width: 2
+    height: 7
+    rise: 0
+  - character: 33
+    x: 102
+    y: 12
+    width: 2
+    height: 7
+    rise: 0
+  - character: 161
+    x: 105
+    y: 12
+    width: 2
+    height: 7
+    rise: 0
+  - character: 63
+    x: 108
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 191
+    x: 114
+    y: 12
+    width: 5
+    height: 7
+    rise: 0
+  - character: 45
+    x: 120
+    y: 12
+    width: 4
+    height: 7
+    rise: 0
+  - character: 43
+    x: 1
+    y: 23
+    width: 6
+    height: 7
+    rise: 0
+  - character: 47
+    x: 8
+    y: 23
+    width: 5
+    height: 7
+    rise: 0
+  - character: 39
+    x: 14
+    y: 23
+    width: 2
+    height: 7
+    rise: 0
+  - character: 40
+    x: 17
+    y: 23
+    width: 3
+    height: 7
+    rise: 0
+  - character: 41
+    x: 21
+    y: 23
+    width: 3
+    height: 7
+    rise: 0
+  - character: 37
+    x: 25
+    y: 23
+    width: 5
+    height: 7
+    rise: 0
+  - character: 60
+    x: 31
+    y: 23
+    width: 4
+    height: 7
+    rise: 0
+  - character: 62
+    x: 36
+    y: 23
+    width: 4
+    height: 7
+    rise: 0
+  - character: 183
+    x: 41
+    y: 23
+    width: 2
+    height: 7
+    rise: 0
+  - character: 8592
+    x: 44
+    y: 23
+    width: 6
+    height: 7
+    rise: 0
+  - character: 8594
+    x: 51
+    y: 23
+    width: 6
+    height: 7
+    rise: 0
+  - character: 8593
+    x: 58
+    y: 23
+    width: 7
+    height: 7
+    rise: 0
+  - character: 8595
+    x: 66
+    y: 23
+    width: 7
+    height: 7
+    rise: 0
+  - character: 34
+    x: 74
+    y: 23
+    width: 5
+    height: 7
+    rise: 0
+  - character: 64
+    x: 80
+    y: 23
+    width: 7
+    height: 7
+    rise: 0
+  - character: 38
+    x: 88
+    y: 23
+    width: 5
+    height: 7
+    rise: 0
+  - character: 193
+    x: 94
+    y: 23
+    width: 5
+    height: 10
+    rise: 3
+  - character: 201
+    x: 100
+    y: 23
+    width: 4
+    height: 10
+    rise: 3
+  - character: 205
+    x: 105
+    y: 23
+    width: 2
+    height: 10
+    rise: 3
+  - character: 211
+    x: 108
+    y: 23
+    width: 5
+    height: 10
+    rise: 3
+  - character: 218
+    x: 114
+    y: 23
+    width: 5
+    height: 10
+    rise: 3
+  - character: 209
+    x: 120
+    y: 23
+    width: 6
+    height: 9
+    rise: 2
+  - character: 220
+    x: 1
+    y: 34
+    width: 5
+    height: 9
+    rise: 2

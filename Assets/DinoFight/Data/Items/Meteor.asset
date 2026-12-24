@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf01c2c4d17d9c94e87d739e34d7b3ed, type: 3}
+  m_Name: Meteor
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Items.MeteorShowerEffect
+  displayName: LLUVIA DE METEORITOS
+  description: "LA EXTINCI\xD3N CAE SOBRE TUS RIVALES"
+  icon: {fileID: 21300000, guid: f87dfe53c5371334e8f959ccf364deea, type: 3}
+  glow: {r: 1, g: 0.5411765, b: 0.3137255, a: 1}
+  cue: 30
+  harmful: 0
+  weight: 1
+  meteorPrefab: {fileID: 6008165710656422608, guid: 132ccfd851b79f049ad6704f77ed2aee, type: 3}
+  perRival: 3
+  spread: 1.6
+  height: 10
+  stagger: 3
+  lowestY: -8

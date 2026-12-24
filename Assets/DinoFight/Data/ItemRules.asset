@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d436f7af33c0454d84289409be39c6f, type: 3}
+  m_Name: ItemRules
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Items.ItemRules
+  items:
+  - {fileID: 11400000, guid: 41d6dcf59aee1264686810b926f95067, type: 2}
+  - {fileID: 11400000, guid: eb9393a7c9019bf409eba7cb43a924f3, type: 2}
+  - {fileID: 11400000, guid: 413984376def21841adeb53ae4862297, type: 2}
+  - {fileID: 11400000, guid: ffe62a0338f8d9f4fa61d94b3f025735, type: 2}
+  - {fileID: 11400000, guid: ddc70d98c7565ad44a2602e3c0f24093, type: 2}
+  - {fileID: 11400000, guid: b3ef7dcbafca38241a9c55c41cf1e82a, type: 2}
+  - {fileID: 11400000, guid: 819f55865100dd64c9d2b0b13eac2f46, type: 2}
+  - {fileID: 11400000, guid: 85c9ac61c1242c3418d1d0e18536ddf1, type: 2}
+  - {fileID: 11400000, guid: e589a80f2d6e1b840b13caaaac4cb4a8, type: 2}
+  - {fileID: 11400000, guid: 756832ee4413bb24bb15a44ef518e7ee, type: 2}
+  - {fileID: 11400000, guid: f6d0aff67cb91fc49bdcb598bd701135, type: 2}
+  - {fileID: 11400000, guid: daabfc6a3e7fbb24d9fdd558a8ca272b, type: 2}
+  intervals:
+  - 13
+  - 8
+  - 4.5

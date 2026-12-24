@@ -1,0 +1,153 @@
+{
+ "cell": 32,
+ "footRow": 28,
+ "clips": [
+  {
+   "name": "idle",
+   "row": 0,
+   "frames": 3,
+   "fps": 5,
+   "loop": true
+  },
+  {
+   "name": "walk",
+   "row": 1,
+   "frames": 6,
+   "fps": 12,
+   "loop": true
+  },
+  {
+   "name": "run",
+   "row": 2,
+   "frames": 6,
+   "fps": 16,
+   "loop": true
+  },
+  {
+   "name": "kick",
+   "row": 3,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  {
+   "name": "hurt",
+   "row": 4,
+   "frames": 3,
+   "fps": 14,
+   "loop": false
+  },
+  {
+   "name": "ko",
+   "row": 5,
+   "frames": 4,
+   "fps": 9,
+   "loop": false
+  },
+  {
+   "name": "egg",
+   "row": 6,
+   "frames": 4,
+   "fps": 7,
+   "loop": true
+  },
+  {
+   "name": "hatch",
+   "row": 7,
+   "frames": 8,
+   "fps": 10,
+   "loop": false
+  },
+  {
+   "name": "ghost",
+   "row": 8,
+   "frames": 3,
+   "fps": 6,
+   "loop": true
+  },
+  {
+   "name": "bite",
+   "row": 9,
+   "frames": 5,
+   "fps": 20,
+   "loop": false
+  },
+  {
+   "name": "rise",
+   "row": 10,
+   "frames": 2,
+   "fps": 10,
+   "loop": false
+  },
+  {
+   "name": "fall",
+   "row": 11,
+   "frames": 2,
+   "fps": 8,
+   "loop": true
+  },
+  {
+   "name": "land",
+   "row": 12,
+   "frames": 2,
+   "fps": 14,
+   "loop": false
+  },
+  {
+   "name": "uppercut",
+   "row": 13,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  {
+   "name": "airspin",
+   "row": 14,
+   "frames": 4,
+   "fps": 20,
+   "loop": true
+  },
+  {
+   "name": "stomp",
+   "row": 15,
+   "frames": 4,
+   "fps": 16,
+   "loop": false
+  },
+  {
+   "name": "guard",
+   "row": 16,
+   "frames": 2,
+   "fps": 24,
+   "loop": false
+  },
+  {
+   "name": "guardhit",
+   "row": 17,
+   "frames": 2,
+   "fps": 14,
+   "loop": false
+  },
+  {
+   "name": "tumble",
+   "row": 18,
+   "frames": 4,
+   "fps": 14,
+   "loop": true
+  },
+  {
+   "name": "dizzy",
+   "row": 19,
+   "frames": 6,
+   "fps": 8,
+   "loop": true
+  },
+  {
+   "name": "victory",
+   "row": 20,
+   "frames": 6,
+   "fps": 9,
+   "loop": true
+  }
+ ]
+}

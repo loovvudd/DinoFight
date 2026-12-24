@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ce20b41dd3f721499f123559019f1a6, type: 3}
+  m_Name: Stage_Volcano
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.StageDefinition
+  displayName: "CORAZ\xD3N DE LAVA"
+  hint: CUIDADO CON LOS METEORITOS
+  sceneName: Stage_Volcano
+  thumbnail: {fileID: 21300000, guid: 215e1698b2dbba54a82a320e87a01890, type: 3}
+  music: 3

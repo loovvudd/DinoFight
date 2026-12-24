@@ -1,0 +1,505 @@
+fileFormatVersion: 2
+guid: df94479993016da49be065e6aa6819d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5010398233356358674
+    second: roar_0
+  - first:
+      213: 5623600801787430915
+    second: roar_1
+  - first:
+      213: -2277795795531644572
+    second: roar_2
+  - first:
+      213: 3774139453759413296
+    second: roar_3
+  - first:
+      213: 1901891220486605251
+    second: roar_4
+  - first:
+      213: -8787006040714172527
+    second: roar_5
+  - first:
+      213: -8707295007179875131
+    second: roar_6
+  - first:
+      213: -5421812461561280518
+    second: roar_7
+  - first:
+      213: -3084125242949439666
+    second: roar_8
+  - first:
+      213: -2301455827927569219
+    second: roar_9
+  - first:
+      213: -9025537509947396857
+    second: roar_10
+  - first:
+      213: 3964813604652739811
+    second: roar_11
+  - first:
+      213: 6558573873071726525
+    second: roar_12
+  - first:
+      213: 6228989449198599132
+    second: roar_13
+  - first:
+      213: -1621017602451136700
+    second: roar_14
+  - first:
+      213: 5464564967048091109
+    second: roar_15
+  - first:
+      213: 1800311837792268370
+    second: roar_16
+  - first:
+      213: 4801482958900849951
+    second: roar_17
+  - first:
+      213: -6302314564422566422
+    second: roar_18
+  - first:
+      213: -3781875591853876519
+    second: roar_19
+  - first:
+      213: -5317669720919982645
+    second: roar_20
+  - first:
+      213: 2554338349994284769
+    second: roar_21
+  - first:
+      213: 972916492157817243
+    second: roar_22
+  - first:
+      213: 2098673214810063089
+    second: roar_23
+  - first:
+      213: -6773648085856741100
+    second: roar_24
+  - first:
+      213: -4740199779115835277
+    second: roar_25
+  - first:
+      213: -7014391138840265056
+    second: roar_26
+  - first:
+      213: 2586986192976007359
+    second: roar_27
+  - first:
+      213: -8445251952030555329
+    second: roar_28
+  - first:
+      213: 1484375683080427874
+    second: roar_29
+  - first:
+      213: 1404174241482500973
+    second: roar_30
+  - first:
+      213: 2366083416583479429
+    second: roar_31
+  - first:
+      213: 69955611949561620
+    second: roar_32
+  - first:
+      213: -4946799501348554399
+    second: roar_33
+  - first:
+      213: -4551599477397344876
+    second: roar_34
+  - first:
+      213: 2530645744809663626
+    second: roar_35
+  - first:
+      213: 3340145673054177572
+    second: roar_36
+  - first:
+      213: 8059410653936466407
+    second: roar_37
+  - first:
+      213: -1600542263291559256
+    second: roar_38
+  - first:
+      213: -2807236891278193094
+    second: roar_39
+  - first:
+      213: 6191252486566736306
+    second: roar_40
+  - first:
+      213: 7917472555299591763
+    second: roar_41
+  - first:
+      213: 7065387597563478790
+    second: roar_42
+  - first:
+      213: -1496384261509768553
+    second: roar_43
+  - first:
+      213: -3929462327294783694
+    second: roar_44
+  - first:
+      213: -4642028531500000168
+    second: roar_45
+  - first:
+      213: 614136146538749139
+    second: roar_46
+  - first:
+      213: 7557699814912476571
+    second: roar_47
+  - first:
+      213: -1908817389415031108
+    second: roar_48
+  - first:
+      213: -3826261868661012100
+    second: roar_49
+  - first:
+      213: 4995696910264660429
+    second: roar_50
+  - first:
+      213: -1984963858213383883
+    second: roar_51
+  - first:
+      213: -6300631894791059286
+    second: roar_52
+  - first:
+      213: -2360346762546499254
+    second: roar_53
+  - first:
+      213: 5709238578395367827
+    second: roar_54
+  - first:
+      213: -273743463520799637
+    second: roar_55
+  - first:
+      213: -3734232419823409570
+    second: roar_56
+  - first:
+      213: -4614979752416046813
+    second: roar_57
+  - first:
+      213: 8579888734906727479
+    second: roar_58
+  - first:
+      213: 8314386959295426966
+    second: roar_59
+  - first:
+      213: -9222965710831050653
+    second: roar_60
+  - first:
+      213: 5814883407865183368
+    second: roar_61
+  - first:
+      213: -6072710872015032758
+    second: roar_62
+  - first:
+      213: 6770748186472978400
+    second: roar_63
+  - first:
+      213: -7700030934103814244
+    second: roar_64
+  - first:
+      213: -6765437359094735605
+    second: roar_65
+  - first:
+      213: -5915449487406866633
+    second: roar_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: roar_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc14fcf13043694fb37f77d6aa11d34
+      internalID: -1424889269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_01
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb35ca5b4c52ca841ae50e5ea2e93e15
+      internalID: -890763297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_02
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605d18f32bfce0242bbe8fb8218f6123
+      internalID: -1840973964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_03
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55294e469b1bd4b43aa2de8f9e6ee15e
+      internalID: 1823916422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8417f00768d2749afb1c44d12e3067
+      internalID: -1395610523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_05
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4dd908eaf5e0ea41969eed0c3e83c8d
+      internalID: -1811538536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roar_06
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ca74428aef7d54793b860933a40e7c
+      internalID: -1212408564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c29e4b415701f3441b2b4ce86e1d98c5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      roar_00: -1424889269
+      roar_01: -890763297
+      roar_02: -1840973964
+      roar_03: 1823916422
+      roar_04: -1395610523
+      roar_05: -1811538536
+      roar_06: -1212408564
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

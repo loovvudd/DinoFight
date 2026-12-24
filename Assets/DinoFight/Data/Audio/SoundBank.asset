@@ -1,0 +1,268 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deb87acea7505a446937fafeb0c0de8b, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Audio.SoundBank
+  cues:
+  - cue: 1
+    variants:
+    - {fileID: 8300000, guid: a7c60fc73ee64b942b341136aa3e258c, type: 3}
+    - {fileID: 8300000, guid: 40366fcc6295c37439a48ec421de828a, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 2
+    variants:
+    - {fileID: 8300000, guid: 819581c1b1f53384081c687341250a57, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 3
+    variants:
+    - {fileID: 8300000, guid: d2f0a40b33624ca46a5ac85927fdb552, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 4
+    variants:
+    - {fileID: 8300000, guid: 3e15f17bf1bfcbc4c85e065afb782a92, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 5
+    variants:
+    - {fileID: 8300000, guid: afc31350831f62348bfa5821bd063062, type: 3}
+    - {fileID: 8300000, guid: fc86bf916a7234646ae8b29a3352fc81, type: 3}
+    - {fileID: 8300000, guid: 8dad39bbcf5a19b44ba188b0e8fed0c5, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 6
+    variants:
+    - {fileID: 8300000, guid: 448b8ae46cfe470418ce9f92fc0a27db, type: 3}
+    - {fileID: 8300000, guid: 0e48d2f094dd4774cb16ed7ff5ffc0c1, type: 3}
+    - {fileID: 8300000, guid: 01dcec3b32cf6ff49aae439d38ad9a03, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 7
+    variants:
+    - {fileID: 8300000, guid: 03cd7c5e0a9e5e94ab910e33fa8574ab, type: 3}
+    - {fileID: 8300000, guid: 75f0b4b9c42b48e44bd063b9cbcd901d, type: 3}
+    - {fileID: 8300000, guid: e246032463aa86c4bbb28a2b49d289eb, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 8
+    variants:
+    - {fileID: 8300000, guid: 391c8fc3f4bd3c14b85737406a61a05d, type: 3}
+    - {fileID: 8300000, guid: 8e7253b2f1cd6974792d6487412b3d34, type: 3}
+    - {fileID: 8300000, guid: 11b2821ddc4c21143838ea8cba541d2d, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 9
+    variants:
+    - {fileID: 8300000, guid: 6592c5cae9f8ceb4b93933eed499c646, type: 3}
+    - {fileID: 8300000, guid: f58925f6b8f1df54e91dc090fe2f454f, type: 3}
+    - {fileID: 8300000, guid: fd8064346ca0a64438c03905db7b6f39, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 10
+    variants:
+    - {fileID: 8300000, guid: 681f5f27f67e66d42a9fae3c88f07679, type: 3}
+    - {fileID: 8300000, guid: cb38956218c2d6345a122eaf77e79e17, type: 3}
+    - {fileID: 8300000, guid: d067af5009e4dd0458681c87e23b90de, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 11
+    variants:
+    - {fileID: 8300000, guid: 5a0512b930047e846b7cdaa8c9e37fd2, type: 3}
+    - {fileID: 8300000, guid: a6cd6447766d4a345936742546402324, type: 3}
+    - {fileID: 8300000, guid: c6ca0c56abc163042921fd6628356f02, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 12
+    variants:
+    - {fileID: 8300000, guid: ef1a817782c947548afe39c4a56ee506, type: 3}
+    - {fileID: 8300000, guid: f3b08035d7bfb5a4e92837aa2755241c, type: 3}
+    - {fileID: 8300000, guid: 77454c047e9010141b42e6d60b36afd4, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 13
+    variants:
+    - {fileID: 8300000, guid: 8862873a770742048b0825840b3d7372, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 14
+    variants:
+    - {fileID: 8300000, guid: 5db37e619d5ec6c4ebf1926eb7d795de, type: 3}
+    - {fileID: 8300000, guid: 7ae234a8245bd034aa0f958cf966566b, type: 3}
+    - {fileID: 8300000, guid: 76d3947f514461a4dafbbfa564788364, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 15
+    variants:
+    - {fileID: 8300000, guid: c3bc2ac857b098b4c9b473bebdcda3c0, type: 3}
+    - {fileID: 8300000, guid: 6a8998280a447ec428f3f42a5efb6837, type: 3}
+    - {fileID: 8300000, guid: 0a633e9d2cc7c4d4fbe1500c3d214e73, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 16
+    variants:
+    - {fileID: 8300000, guid: a5ba344008071b64a9eddd366d770884, type: 3}
+    - {fileID: 8300000, guid: 586fdb2e482847043a75247fac7c780a, type: 3}
+    - {fileID: 8300000, guid: e54272b32310d8f47b10369762da7a9d, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 17
+    variants:
+    - {fileID: 8300000, guid: 29fa6bcb9ba29e041b0a49d39f2d1e92, type: 3}
+    - {fileID: 8300000, guid: 27b20b20cdc7a4844ae73f64b5400cfb, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 18
+    variants:
+    - {fileID: 8300000, guid: 60279949e747b1b4191f11ef2b906d71, type: 3}
+    - {fileID: 8300000, guid: 775b165716f385a4da7324874da929bd, type: 3}
+    - {fileID: 8300000, guid: 29eca2ed615f3314fac05a1f8841f6c7, type: 3}
+    volume: 1
+    pitchJitter: 0.05
+  - cue: 19
+    variants:
+    - {fileID: 8300000, guid: 1f5fb8294ecaad145ad45658cc9becb6, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 20
+    variants:
+    - {fileID: 8300000, guid: 00ee38e804414bf4f918080940527b2b, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 21
+    variants:
+    - {fileID: 8300000, guid: ef9589738ea011348a545048e3074f30, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 22
+    variants:
+    - {fileID: 8300000, guid: c93c38b66a5b8d849ae9dcf99410895e, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 23
+    variants:
+    - {fileID: 8300000, guid: a0a91a68b55c35c45aa99df071f4f013, type: 3}
+    - {fileID: 8300000, guid: 2dd0c3148534e3f44a05ab793768545f, type: 3}
+    - {fileID: 8300000, guid: c1e515378a6dedd43b186fb3b09889d5, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 24
+    variants:
+    - {fileID: 8300000, guid: 107e1e8434f1a154da819bd262fdbbe1, type: 3}
+    - {fileID: 8300000, guid: 734f91d0a7a7ecf4c990b538402452a0, type: 3}
+    - {fileID: 8300000, guid: 51912879dff23f240a5082f3dc5aaa4e, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 25
+    variants:
+    - {fileID: 8300000, guid: 2d06f1de24a755641ae0f24324220cbb, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 26
+    variants:
+    - {fileID: 8300000, guid: 7b374897d1a5ed14bb6765601c34f0ae, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 27
+    variants:
+    - {fileID: 8300000, guid: ef6a3cbf06dbd854992f18ef8ac05ab7, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 28
+    variants:
+    - {fileID: 8300000, guid: 0915e5406102bf445bc95699b4c368ec, type: 3}
+    - {fileID: 8300000, guid: dac09ada88715864483a318b02dac38a, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 29
+    variants:
+    - {fileID: 8300000, guid: 37a3acc1b568b084490d55464987d5f6, type: 3}
+    - {fileID: 8300000, guid: 4d0dc619af1b7ea48b6c0b5db3b25a2b, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 30
+    variants:
+    - {fileID: 8300000, guid: d959af17fd6f5924e95ccbd82fb83017, type: 3}
+    - {fileID: 8300000, guid: a35b4ad5dbb6de94e9350e92f0d420ed, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 31
+    variants:
+    - {fileID: 8300000, guid: 24be27967331df64fb2416353b25c2bd, type: 3}
+    - {fileID: 8300000, guid: f4fff6c6dce0d2a488c71add47ea21ec, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 32
+    variants:
+    - {fileID: 8300000, guid: 1745f424c6e3d4748b651430e22e1853, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 33
+    variants:
+    - {fileID: 8300000, guid: 0865401a6a34d9746a8041e8c2714afd, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 34
+    variants:
+    - {fileID: 8300000, guid: 866fbddc7d762b347b3a35970efde8bf, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 35
+    variants:
+    - {fileID: 8300000, guid: 1615d297da9a7ac4692ceeceecc18a13, type: 3}
+    - {fileID: 8300000, guid: 6d899bd057a4df147b82271902e50471, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 36
+    variants:
+    - {fileID: 8300000, guid: dfdf65635844e1a43bd196e69b252fca, type: 3}
+    - {fileID: 8300000, guid: 8534bd9966774954cac1a299567582b2, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 37
+    variants:
+    - {fileID: 8300000, guid: 6a90c8d4ba6509e44b34c9238b04a960, type: 3}
+    - {fileID: 8300000, guid: 2b2ec27f5fa27c245a812c725fda8b9a, type: 3}
+    volume: 1
+    pitchJitter: 0
+  - cue: 38
+    variants:
+    - {fileID: 8300000, guid: 299941c48d0e1ac4c903b38e8a9414d3, type: 3}
+    - {fileID: 8300000, guid: ea6213e6d6522b940946806d6727ce66, type: 3}
+    volume: 1
+    pitchJitter: 0
+  music:
+  - track: 1
+    clip: {fileID: 8300000, guid: 528c25b25dbd1a341be1e47f48488742, type: 3}
+    volume: 0.5
+    loop: 1
+  - track: 2
+    clip: {fileID: 8300000, guid: 30945c6a33bccf6438549e4d2723aa36, type: 3}
+    volume: 0.5
+    loop: 1
+  - track: 3
+    clip: {fileID: 8300000, guid: be732f5387264a74fb9b3bc72c8a9314, type: 3}
+    volume: 0.5
+    loop: 1
+  - track: 4
+    clip: {fileID: 8300000, guid: bfb4eaaffa6e8c0478dfffbce1da73bb, type: 3}
+    volume: 0.5
+    loop: 1
+  - track: 5
+    clip: {fileID: 8300000, guid: b2b66d9716193d04ca4534340af6a1ad, type: 3}
+    volume: 0.5
+    loop: 1
+  - track: 6
+    clip: {fileID: 8300000, guid: 86dd28a307a825b4991a1804e668b162, type: 3}
+    volume: 0.5
+    loop: 1

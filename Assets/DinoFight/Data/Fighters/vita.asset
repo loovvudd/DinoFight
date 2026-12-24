@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad89efcd6a211584c9cf37ac73dd6252, type: 3}
+  m_Name: vita
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.FighterDefinition
+  displayName: VITA
+  epithet: "REL\xC1MPAGO VERDE"
+  description: 
+  themeColor: {r: 0.65882355, g: 0.84705883, b: 0.3137255, a: 1}
+  clips: {fileID: 11400000, guid: aa14893990dcd7447932d2d863738af2, type: 2}
+  attributes:
+    runSpeed: 6.3
+    sprintMultiplier: 1.45
+    jumpSpeed: 11.8
+    airJumps: 2
+    dashSpeed: 15
+    weight: 0.92
+    power: 1.02
+    maxGuard: 85
+  moveset:
+    neutral: {fileID: 11400000, guid: d290536831864664e88bc535561d1fae, type: 2}
+    side: {fileID: 11400000, guid: 3be9b7a67a9db99458c55f601cd3be66, type: 2}
+    up: {fileID: 11400000, guid: 49951801a7639b54c8b4e396173f2dee, type: 2}
+    down: {fileID: 11400000, guid: 912cd335ff35b144f97c173171d1486b, type: 2}
+    air: {fileID: 11400000, guid: 4f026d902903504479005fcc5303a843, type: 2}
+    airSide: {fileID: 11400000, guid: 922d49c3d584f184f9c81f08e85ec7ab, type: 2}
+    airDown: {fileID: 11400000, guid: 122a3084a394fe34cbf17886550df711, type: 2}
+    dash: {fileID: 11400000, guid: 787c37c2718a9284fb9e87284476cbe8, type: 2}
+    special: {fileID: 11400000, guid: 33f9cc9fa2108cd40b93296f7e8cb6ea, type: 2}
+  specialName: CARRERA RAYO
+  specialHint: ATACA DE NUEVO PARA UNA SEGUNDA CARRERA

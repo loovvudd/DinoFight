@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: WaterShot
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 9
+  loopClip: 0
+  startup: 0.14
+  active: 0.08
+  recovery: 0.22
+  hitboxCenter: {x: 0, y: 0}
+  hitboxSize: {x: 0, y: 0}
+  damage: 8
+  guardDamage: 16
+  knockback: {x: 2.2, y: 8.4}
+  knockbackGrowth: 0.6
+  hitstun: 0.5
+  spike: 0
+  followUp: {fileID: 0}
+  selfVelocity: {x: 0, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 0, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 0
+  projectile: {fileID: 4979247881429831871, guid: 100c3ade9abf59e4698d9ad953b27033, type: 3}
+  projectileOffset: {x: 0.7, y: 0.6}
+  bothSides: 0
+  cooldown: 3
+  castEffect: 12
+  usefulRange: {x: 1.2, y: 7}
+  hitStop: 0.06
+  shake: 0.4
+  swingCue: 28
+  hitCue: 11

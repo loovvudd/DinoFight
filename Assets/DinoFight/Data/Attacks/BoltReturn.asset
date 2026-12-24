@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: BoltReturn
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 2
+  loopClip: 1
+  startup: 0.05
+  active: 0.27
+  recovery: 0.16
+  hitboxCenter: {x: 0.2, y: 0.5}
+  hitboxSize: {x: 1.4, y: 1}
+  damage: 2.6
+  guardDamage: 5
+  knockback: {x: 8, y: 5}
+  knockbackGrowth: 0.5
+  hitstun: 0.36
+  spike: 0
+  followUp: {fileID: 0}
+  selfVelocity: {x: 0, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 13, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0.08
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 1
+  projectile: {fileID: 0}
+  projectileOffset: {x: 0.6, y: 0.5}
+  bothSides: 0
+  cooldown: 4
+  castEffect: 15
+  usefulRange: {x: 0.4, y: 3.8}
+  hitStop: 0.03
+  shake: 0.25
+  swingCue: 31
+  hitCue: 11

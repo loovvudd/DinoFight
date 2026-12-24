@@ -1,0 +1,474 @@
+fileFormatVersion: 2
+guid: f037139659292f543bff292ed9d38d30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1015995910482655311
+    second: rubble_0
+  - first:
+      213: 4883417157604803035
+    second: rubble_1
+  - first:
+      213: -8783842194852982179
+    second: rubble_2
+  - first:
+      213: 5168852346143184095
+    second: rubble_3
+  - first:
+      213: 8120169376466794617
+    second: rubble_4
+  - first:
+      213: 6212316872259392414
+    second: rubble_5
+  - first:
+      213: -2069903660241502270
+    second: rubble_6
+  - first:
+      213: -4358967717993530392
+    second: rubble_7
+  - first:
+      213: -4350036169167779993
+    second: rubble_8
+  - first:
+      213: -7655617639537917238
+    second: rubble_9
+  - first:
+      213: 2728061032322380404
+    second: rubble_10
+  - first:
+      213: 4539658797287611103
+    second: rubble_11
+  - first:
+      213: -3132129624649533897
+    second: rubble_12
+  - first:
+      213: -95198595926633748
+    second: rubble_13
+  - first:
+      213: 7955168196391261728
+    second: rubble_14
+  - first:
+      213: 4402047735948401266
+    second: rubble_15
+  - first:
+      213: 7603557280530685800
+    second: rubble_16
+  - first:
+      213: 2448846049390910363
+    second: rubble_17
+  - first:
+      213: 1263285991018622929
+    second: rubble_18
+  - first:
+      213: -3836169826110668965
+    second: rubble_19
+  - first:
+      213: -3413109115980486016
+    second: rubble_20
+  - first:
+      213: -5841270593721846095
+    second: rubble_21
+  - first:
+      213: -217069610997244033
+    second: rubble_22
+  - first:
+      213: -3298013039126159085
+    second: rubble_23
+  - first:
+      213: -91572348263439295
+    second: rubble_24
+  - first:
+      213: 5123295606095631446
+    second: rubble_25
+  - first:
+      213: -324925266157614301
+    second: rubble_26
+  - first:
+      213: 6950335183317881443
+    second: rubble_27
+  - first:
+      213: -8599207333050490146
+    second: rubble_28
+  - first:
+      213: 5372070023182657709
+    second: rubble_29
+  - first:
+      213: 7342272934421196035
+    second: rubble_30
+  - first:
+      213: -7081576954824028614
+    second: rubble_31
+  - first:
+      213: -1058179562189318980
+    second: rubble_32
+  - first:
+      213: 5296106227783330528
+    second: rubble_33
+  - first:
+      213: 6114689216479058758
+    second: rubble_34
+  - first:
+      213: -1873783443675928676
+    second: rubble_35
+  - first:
+      213: -8450203866052925278
+    second: rubble_36
+  - first:
+      213: -4369073849172432942
+    second: rubble_37
+  - first:
+      213: 7183708947697085402
+    second: rubble_38
+  - first:
+      213: 938154106018653527
+    second: rubble_39
+  - first:
+      213: -9198555843217068016
+    second: rubble_40
+  - first:
+      213: -7647710189016124252
+    second: rubble_41
+  - first:
+      213: -8766390960123547722
+    second: rubble_42
+  - first:
+      213: -5666391702388991533
+    second: rubble_43
+  - first:
+      213: 1504549114712829299
+    second: rubble_44
+  - first:
+      213: 5568323482860719618
+    second: rubble_45
+  - first:
+      213: -5776904933189977455
+    second: rubble_46
+  - first:
+      213: 7908274372484234485
+    second: rubble_47
+  - first:
+      213: -7974279730668422899
+    second: rubble_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rubble_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f98b9aa8aec1c4b831b3d38537d950
+      internalID: 774357277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_01
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b72efbe83b28c664f8f3cef8e7d22e95
+      internalID: 1726361865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_02
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff7c1983bb184134c9d8012007099469
+      internalID: 1517171540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_03
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fd4890de18e8543ac0eb226c1901ab
+      internalID: -1360903971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_04
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acad5bfd579638459087db1947afac4
+      internalID: 1511979669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_05
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea3953e9390bdb74092a55d45aa7d717
+      internalID: -1480535176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_06
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b4046412ef6b04ab048616f4bc2171
+      internalID: 764993764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rubble_07
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0813ea23ee9c2847b6348a39ca0b141
+      internalID: -996197406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18f95da5227c3674ead61cf7abc6741a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rubble_00: 774357277
+      rubble_01: 1726361865
+      rubble_02: 1517171540
+      rubble_03: -1360903971
+      rubble_04: 1511979669
+      rubble_05: -1480535176
+      rubble_06: 764993764
+      rubble_07: -996197406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

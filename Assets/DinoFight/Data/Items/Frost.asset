@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f6cc6456c333e44bbf1a7c054c75ee, type: 3}
+  m_Name: Frost
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Items.FreezeEffect
+  displayName: SOPLO GLACIAL
+  description: CONGELA A LOS RIVALES CERCANOS
+  icon: {fileID: 21300000, guid: 05857a6eea2a9a44585c867231c3515c, type: 3}
+  glow: {r: 0.6117647, g: 0.9098039, b: 1, a: 1}
+  cue: 32
+  harmful: 0
+  weight: 1.5
+  radius: 5
+  duration: 1.5

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5af677aa65e644f46be858c823e004bd, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.GameCatalog
+  fighters:
+  - {fileID: 11400000, guid: 3ed3c479d1051564086b2c1fce369242, type: 2}
+  - {fileID: 11400000, guid: 725c5f547f3fdb44f89aa5a90c76834c, type: 2}
+  - {fileID: 11400000, guid: 52c7b0ea50c0e5645b38ff29522de33f, type: 2}
+  - {fileID: 11400000, guid: a107dcf37df86cc4a97f6262ec084083, type: 2}
+  - {fileID: 11400000, guid: 52075c08ac60ea14fbcbb660590d73b5, type: 2}
+  - {fileID: 11400000, guid: 3302960d595c09a40bf4cf2ab5013faf, type: 2}
+  - {fileID: 11400000, guid: 34931c6ce2eb3764a964205e49e984aa, type: 2}
+  - {fileID: 11400000, guid: bcc15fd5f6f13e445892ed5b4220640e, type: 2}
+  stages:
+  - {fileID: 11400000, guid: f89ee347ef087d047898f662c2f94934, type: 2}
+  - {fileID: 11400000, guid: 637b4e46ed07c1f4682701cd7976fc56, type: 2}
+  - {fileID: 11400000, guid: 2d2e478a0ec8ea64da4374f949d9ee50, type: 2}
+  cpuProfiles:
+  - {fileID: 11400000, guid: 30b8cb322d365b14ca2906dcc855e9a3, type: 2}
+  - {fileID: 11400000, guid: c8269861e411afe47b56fa952df92f6d, type: 2}
+  - {fileID: 11400000, guid: 235c840d5ddb02c4fb3f57cea53542fb, type: 2}
+  trainingProfile: {fileID: 11400000, guid: b9d1b87f3d4ddf84dbf78fad3cf05e8a, type: 2}

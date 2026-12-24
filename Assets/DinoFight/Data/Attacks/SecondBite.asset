@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb63740c4332aee4381ef39d341a3da6, type: 3}
+  m_Name: SecondBite
+  m_EditorClassIdentifier: DinoFight.Runtime::DinoFight.Data.AttackDefinition
+  clip: 9
+  loopClip: 0
+  startup: 0.05
+  active: 0.08
+  recovery: 0.15
+  hitboxCenter: {x: 0.66, y: 0.55}
+  hitboxSize: {x: 1, y: 0.8}
+  damage: 4
+  guardDamage: 10
+  knockback: {x: 2.2, y: 1.6}
+  knockbackGrowth: 0.35
+  hitstun: 0.32
+  spike: 0
+  followUp: {fileID: 11400000, guid: 2a8655e55ff6d1d4da93694adf848b97, type: 2}
+  selfVelocity: {x: 2.6, y: 0}
+  overrideVertical: 0
+  activeVelocity: {x: 0, y: 0}
+  activeUntilLanding: 0
+  hitInterval: 0
+  armored: 0
+  radial: 0
+  freeze: 0
+  ambushRange: 0
+  invulnerable: 0
+  projectile: {fileID: 0}
+  projectileOffset: {x: 0.6, y: 0.5}
+  bothSides: 0
+  cooldown: 0
+  castEffect: 0
+  usefulRange: {x: 0, y: 1.5}
+  hitStop: 0.05
+  shake: 0.25
+  swingCue: 9
+  hitCue: 11
